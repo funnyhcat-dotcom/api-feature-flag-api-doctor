@@ -1,0 +1,49 @@
+{
+  "name": "api-feature-flag-api-doctor",
+  "version": "0.1.0",
+  "description": "Audit feature flag API docs for flag model, evaluation, targeting, rollout, environments, fallbacks, SDK caching, audit logs, permissions, rollback, metrics, consistency, cleanup, and privacy.",
+  "type": "module",
+  "bin": {
+    "api-feature-flag-api-doctor": "bin/api-feature-flag-api-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-feature-flag-api-doctor.js examples/good.md --min-score 90 && node bin/api-feature-flag-api-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "feature-flags",
+    "rollout",
+    "experimentation",
+    "documentation",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-feature-flag-api-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-feature-flag-api-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-feature-flag-api-doctor#readme",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./src/index.js"
+  }
+}
